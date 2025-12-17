@@ -1,0 +1,11 @@
+body {
+    background-color: #ffeddb; /* 薄いみかん色の背景 */
+    color: #f57f17;            /* 濃いオレンジの文字 */
+    text-align: center;        /* 真ん中寄せ */
+    font-family: sans-serif;
+    padding-top: 50px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
