@@ -1,11 +1,118 @@
+/* 全体の設定：背景を少しクリーム色にして温かみを出す */
 body {
-    background-color: #74819a; /* 薄いみかん色の背景 */
-    color: #f57f17;            /* 濃いオレンジの文字 */
-    text-align: center;        /* 真ん中寄せ */
-    font-family: sans-serif;
-    padding-top: 50px;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    background-color: #fffcf5; /* 薄いみかん色（クリーム） */
+    color: #5d4037; /* 文字は真っ黒ではなく焦げ茶色で柔らかく */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ヘッダー：みかん色！ */
+header {
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
 h1 {
-    font-size: 2.5rem;
+    margin: 0;
+    font-size: 2em;
+}
+
+h2 {
+    color: #ef6c00; /* 濃いオレンジ */
+    border-bottom: 2px solid #ffcc80;
+    padding-bottom: 5px;
+}
+
+/* セクションごとの箱 */
+section, form {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* ほんのり影 */
+}
+
+/* リンクや強調 */
+a {
+    color: #ef6c00;
+    text-decoration: none;
+}
+
+/* ボタンのデザイン：みかんの実のような丸みと色 */
+button {
+    background-color: #ff9800; /* オレンジ */
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1em;
+    border-radius: 30px; /* 丸くする */
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    display: block;
+    margin: 20px auto; /* 真ん中に配置 */
+}
+
+button:hover {
+    background-color: #f57c00; /* カーソルを乗せると少し濃くなる */
+}
+
+/* 入力フォームを見やすく */
+input[type="text"], input[type="tel"], select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ffcc80; /* 薄いオレンジの枠線 */
+    border-radius: 5px;
+    box-sizing: border-box; /* 枠線を含めたサイズ計算 */
+}
+
+input:focus {
+    outline: none;
+    border-color: #ef6c00; /* 入力中は濃いオレンジに */
+    background-color: #fff8e1;
+}
+
+/* Google Mapsのレスポンシブ対応 */
+iframe {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+/* 中央寄せ用クラス */
+.text-center {
+    text-align: center;
+}
+
+/* 完了画面のタイトル（下の線なし） */
+.submit-title {
+    border: none;
+    color: #ef6c00;
+}
+
+/* 注文内容を表示する箱のデザイン */
+.order-summary {
+    background-color: #fff8e1; /* 薄い黄色 */
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block; /* 文字の長さに合わせる */
+    text-align: left;      /* 箱の中の文字は左寄せ */
+    margin: 20px auto;
+    border: 2px solid #ffcc80;
+}
+
+/* 箱の中の各行 */
+.order-item {
+    margin: 5px 0;
+    font-size: 1.1em;
 }
