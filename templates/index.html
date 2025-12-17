@@ -3,13 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mikan Project</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>浜のみかん</title>
 </head>
 <body>
-    <h1>🍊 浜のみかん 🍊</h1>
-    <p>CSSも画像も読み込めています！</p>
-    
-    <img src="{{ url_for('static', filename='images/mikan.jpg') }}" alt="みかん画像" width="300">
+
+    <header>
+        <h1>浜のみかん</h1>
+    </header>
+
+    <section>
+        <h2>浜のみかんについて</h2>
+        <p>
+            愛媛県明浜の太陽の光をたっぷり浴びた、甘くておいしいみかんをお届けします。<br>
+            一つ一つ手作業で選別し、一番美味しい状態でお客様の元へ発送いたします。
+        </p>
+    </section>
+
+    <section>
+        <h2>店舗情報・アクセス</h2>
+        <p>場所はこちらです：</p>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1666.9846463174943!2d132.46738461841278!3d33.31961825588331!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35458ecc061362c9%3A0xb20dae2b6fdf28c1!2z5rWc44Gu44G_44GL44KT5bGL!5e0!3m2!1sja!2sjp!4v1765973801038!5m2!1sja!2sjp"  
+            width="600" 
+            height="450" 
+            style="border:0; width: 100%; max-width: 600px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <section>
+        <h2>ご注文</h2>
+        <p>本年度のみかんの販売を開始しました。</p>
+        <a href="/order">
+            <button style="padding: 10px 20px; font-size: 1.2em;">
+                注文はこちらから
+            </button>
+        </a>
+    </section>
+
 </body>
 </html>
