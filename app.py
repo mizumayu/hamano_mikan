@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
@@ -8,7 +8,7 @@ def index():
     return render_template('index.html')
 
 #注文ページ
-@app.route('order')
+@app.route('/order')
 def order():
     return render_template('order.html')
 
@@ -21,7 +21,7 @@ def submit():
     return f"""
     <h1>ご注文ありがとうございます！</h1>
     <p>{user_name} 様</p>
-    <p>{mikan_kg} のご注文を受け付けました。</p>
+    <p>{kg} のご注文を受け付けました。</p>
     <br>
     <a href="/">トップへ戻る</a>
     """
